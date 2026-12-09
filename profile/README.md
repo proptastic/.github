@@ -22,10 +22,8 @@ forAll(lists(integers()))
     .check(xs -> assertThat(Sort.sort(xs)).hasSize(xs.size()));
 ```
 
-| | Edition | For |
-|---|---|---|
-| ☕ | [**proptastic**](https://github.com/proptastic/proptastic) | Java and Kotlin, and the contract every edition keeps |
-| 🦀 | [**proptastic-rs**](https://github.com/proptastic/proptastic-rs) | the `proptastic` command line, and the Rust edition to come |
+proptastic has an edition for each language, built to one contract, so a property, a failure and
+a command read the same in each. [Editions](https://docs.proptastic.io/editions/) lists them.
 
 **[Documentation](https://docs.proptastic.io/)** ·
 [Quickstart](https://docs.proptastic.io/getting-started/quickstart/) ·
